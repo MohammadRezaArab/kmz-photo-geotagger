@@ -3,7 +3,7 @@ from PySide6.QtWidgets import QMessageBox
 
 
 APP_NAME = "KMZ Photo Geotagger"
-APP_VERSION = "0.1.0"
+APP_VERSION = "0.1.1"
 AUTHOR = "Mohammadreza Arab"
 GITHUB = "https://github.com/arab-smr"
 
