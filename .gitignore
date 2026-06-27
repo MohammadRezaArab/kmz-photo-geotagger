@@ -1,0 +1,56 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Qt Creator / IDE local settings
+.qtcreator/
+*.user
+*.user.*
+*.autosave
+
+# Build outputs
+build/
+build*/
+dist/
+*.spec
+
+# Application outputs
+output/
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Test/input field data
+*.kmz
+*.kml
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/
+# Local test files
+test_core.py
+V0/
+
+# Old Qt Creator / accidental template leftovers
+KmzGeotage/
+mainwindow.py
+
+# Accidental nested project copy
+kmz-photo-geotagger/
